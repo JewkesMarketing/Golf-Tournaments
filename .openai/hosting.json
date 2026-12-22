@@ -1,0 +1,6 @@
+{
+  "framework": "static",
+  "output_dir": "dist",
+  "build_command": "",
+  "install_command": ""
+}
