@@ -1,0 +1,14 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Jewkes Design//Builder Invitationals//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:sponsorship-launch-2027@golf.jewkesdesign.com
+DTSTAMP:20261222T170000Z
+DTSTART;VALUE=DATE:20270129
+DTEND;VALUE=DATE:20270130
+SUMMARY:Jewkes Design - Sponsorships open
+DESCRIPTION:Visit https://golf.jewkesdesign.com for updates and event details.
+URL:https://golf.jewkesdesign.com
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,45 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Jewkes Design//Builder Invitationals//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:thanksgiving-point-2027@golf.jewkesdesign.com
+DTSTAMP:20261222T170000Z
+DTSTART;VALUE=DATE:20270518
+DTEND;VALUE=DATE:20270519
+SUMMARY:Jewkes Design Builder Invitational - Thanksgiving Point
+LOCATION:Thanksgiving Point\, Lehi\, Utah
+DESCRIPTION:Visit https://golf.jewkesdesign.com for updates and event details.
+URL:https://golf.jewkesdesign.com
+END:VEVENT
+BEGIN:VEVENT
+UID:soldier-hollow-2027@golf.jewkesdesign.com
+DTSTAMP:20261222T170000Z
+DTSTART;VALUE=DATE:20270721
+DTEND;VALUE=DATE:20270722
+SUMMARY:Jewkes Design Builder Invitational - Soldier Hollow
+LOCATION:Soldier Hollow\, Midway\, Utah
+DESCRIPTION:Visit https://golf.jewkesdesign.com for updates and event details.
+URL:https://golf.jewkesdesign.com
+END:VEVENT
+BEGIN:VEVENT
+UID:wasatch-mountain-2027@golf.jewkesdesign.com
+DTSTAMP:20261222T170000Z
+DTSTART;VALUE=DATE:20270811
+DTEND;VALUE=DATE:20270812
+SUMMARY:Jewkes Design Builder Invitational - Wasatch Mountain
+LOCATION:Wasatch Mountain\, Midway\, Utah
+DESCRIPTION:Visit https://golf.jewkesdesign.com for updates and event details.
+URL:https://golf.jewkesdesign.com
+END:VEVENT
+BEGIN:VEVENT
+UID:cedar-hills-2027@golf.jewkesdesign.com
+DTSTAMP:20261222T170000Z
+DTSTART;VALUE=DATE:20270831
+DTEND;VALUE=DATE:20270901
+SUMMARY:Jewkes Design Builder Invitational - Cedar Hills
+LOCATION:Cedar Hills\, Cedar Hills\, Utah
+DESCRIPTION:Visit https://golf.jewkesdesign.com for updates and event details.
+URL:https://golf.jewkesdesign.com
+END:VEVENT
+END:VCALENDAR
