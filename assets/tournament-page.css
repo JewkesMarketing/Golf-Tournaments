@@ -34,8 +34,8 @@ body[data-tournament="cedar-hills"]{--course-hero:url('course-cedar-hills.jpg')}
 
 /* Compact related tournament cards */
 .other-tournaments{background:var(--cream);padding:76px 0 84px}
-.other-tournaments-heading{margin:0 0 36px}
-.other-tournaments-heading h2{font-size:clamp(32px,4vw,46px);line-height:1.08;color:var(--ink)}
+.other-tournaments-heading{margin:0 0 36px;text-align:center}
+.other-tournaments-heading h2{font-family:'Crimson Pro',Georgia,serif;font-weight:200;scroll-margin-top:128px;font-size:clamp(32px,4vw,46px);line-height:1.08;color:var(--ink)}
 .other-tournaments-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
 .other-tournament-card{display:flex;flex-direction:column;background:var(--white);border:1px solid var(--taupe);min-width:0;overflow:hidden}
 .other-course-image{display:block;overflow:hidden}
