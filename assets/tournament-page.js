@@ -16,8 +16,8 @@ if(data){
   document.querySelectorAll('[data-field="address"]').forEach(el=>el.textContent=data.address||data.location);
   const mapButton=document.querySelector('.hero-actions .secondary');if(mapButton){mapButton.textContent='Open Google Maps';mapButton.href=data.map;mapButton.target='_blank';mapButton.rel='noopener';}
   document.querySelectorAll('[data-field="calendar"]').forEach(el=>{el.href=data.calendar;el.removeAttribute('download');el.target='_blank';el.rel='noopener'});
-  document.querySelectorAll('[data-level="platinum"]').forEach(el=>el.href=`https://golf.jewkesdesign.com/hs/payments/${data.platinum}?referrer=PAYMENT_LINK`);
-  document.querySelectorAll('[data-level="gold"]').forEach(el=>el.href=`https://golf.jewkesdesign.com/hs/payments/${data.gold}?referrer=PAYMENT_LINK`);
+  document.querySelectorAll('[data-level="platinum"]').forEach(el=>el.href=`https://44907365.hs-sites.com/hs/payments/${data.platinum}?referrer=PAYMENT_LINK`);
+  document.querySelectorAll('[data-level="gold"]').forEach(el=>el.href=`https://44907365.hs-sites.com/hs/payments/${data.gold}?referrer=PAYMENT_LINK`);
   document.querySelectorAll('[data-level="platinum"]').forEach(el=>el.textContent='Sponsor Platinum');
   document.querySelectorAll('[data-level="gold"]').forEach(el=>el.textContent='Sponsor Gold');
   document.querySelectorAll('[data-tournament-name]').forEach(el=>el.textContent=data.name);
