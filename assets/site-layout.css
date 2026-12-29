@@ -1,0 +1,9 @@
+/* Shared site-wide content width, based on the homepage. */
+:root {
+  --content-max: 1360px;
+  --page-gutter: clamp(20px, 4vw, 64px);
+}
+.wrap {
+  width: min(var(--content-max), calc(100% - var(--page-gutter) - var(--page-gutter)));
+  margin: auto;
+}
